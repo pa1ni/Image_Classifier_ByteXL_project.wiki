@@ -135,4 +135,4 @@ Create a user-friendly interface for image input and prediction output.
 ### Real-time Inference:
  Implement mechanisms for real-time image processing and prediction.
 # Meet your Educator
-Hi, I am Pavani Reddy and I will instructor for your course. I have about 4 years of experience as a Placement Expert, mentor, instructor in company specific trainings, technical trainings and placement guidance and currently working with ByteXL in Parul University. I have bachelors degree in Computer Science and Engineering and Masters degree in Masters of Business Administration. Apart from teaching I enjoy doing motivational videos, playing chess.
+Hi, I am Pavani Reddy and I will instructor for your course. I have about 4 years of experience as a Placement Expert, mentor, instructor in company specific trainings, technical trainings and placement guidance and currently working with ByteXL in Parul University. I have bachelors degree in Computer Science and Engineering and Masters degree in Masters of Business Administration. Apart from teaching I enjoy doing motivational videos, playing chess and also I love to explore places.
