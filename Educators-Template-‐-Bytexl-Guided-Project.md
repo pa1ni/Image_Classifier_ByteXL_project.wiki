@@ -56,12 +56,24 @@ Understand the iterative nature of machine learning, including experimentation, 
 Learn to identify and resolve common issues in image classification models.
 
 # Course Objectives
-Understand the fundamentals of computer vision and image classifier.
-Grasp the core concepts of machine learning, particularly supervised learning.
-Apply deep learning techniques, especially convolutional neural networks(CNNs), to image classification tasks.
-Prepare and preprocess image datasets for training and testing.
-Build and train effective image classification models using popular frameworks like TensorFlow or PyTorch.
-Fine-tune hyperparameters to optimize model performance.
-Evaluate model performance using appropriate metrics.
-Deploy image classification models in real-world applications.
-
+### Understand the fundamentals of computer vision and image classifier.
+### Grasp the core concepts of machine learning, particularly supervised learning.
+### Apply deep learning techniques, especially convolutional neural networks(CNNs), to image classification tasks.
+### Prepare and preprocess image datasets for training and testing.
+### Build and train effective image classification models using popular frameworks like TensorFlow or PyTorch.
+### Fine-tune hyperparameters to optimize model performance.
+### Evaluate model performance using appropriate metrics.
+### Deploy image classification models in real-world applications.
+# Key Python Libraries:
+### TensorFlow/PyTorch:
+ Deep learning frameworks for building and training neural networks.
+### NumPy: 
+For numerical operations on arrays.
+### Pandas:
+ For data manipulation and analysis.
+### Matplotlib/Seaborn: 
+For data visualization.
+### Pillow (PIL):
+ For image processing tasks.
+### Scikit-learn:
+ For machine learning algorithms and model evaluation.
