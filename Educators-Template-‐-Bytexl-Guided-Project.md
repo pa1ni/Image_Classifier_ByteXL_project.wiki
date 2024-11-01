@@ -55,15 +55,17 @@ Understand the iterative nature of machine learning, including experimentation, 
 ### Debugging and Troubleshooting: 
 Learn to identify and resolve common issues in image classification models.
 
+
 # Course Objectives
-### Understand the fundamentals of computer vision and image classifier.
-### Grasp the core concepts of machine learning, particularly supervised learning.
-### Apply deep learning techniques, especially convolutional neural networks(CNNs), to image classification tasks.
-### Prepare and preprocess image datasets for training and testing.
-### Build and train effective image classification models using popular frameworks like TensorFlow or PyTorch.
-### Fine-tune hyperparameters to optimize model performance.
-### Evaluate model performance using appropriate metrics.
-### Deploy image classification models in real-world applications.
+
+ * Understand the fundamentals of computer vision and image classifier.
+*  Grasp the core concepts of machine learning, particularly supervised learning.
+* Apply deep learning techniques, especially convolutional neural networks(CNNs), to image classification tasks.
+* Prepare and preprocess image datasets for training and testing.
+* Build and train effective image classification models using popular frameworks like TensorFlow or PyTorch.
+* Fine-tune hyperparameters to optimize model performance.
+* Evaluate model performance using appropriate metrics.
+* Deploy image classification models in real-world applications.
 # Key Python Libraries:
 ### TensorFlow/PyTorch:
  Deep learning frameworks for building and training neural networks.
@@ -132,3 +134,5 @@ Choose a suitable platform (e.g., web application, mobile app, cloud service) to
 Create a user-friendly interface for image input and prediction output.
 ### Real-time Inference:
  Implement mechanisms for real-time image processing and prediction.
+# Meet your Educator
+Hi, I am Pavani Reddy and I will instructor for your course. I have about 4 years of experience as a Placement Expert, mentor, instructor in company specific trainings, technical trainings and placement guidance and currently working with ByteXL in Parul University. I have bachelors degree in Computer Science and Engineering and Masters degree in Masters of Business Administration. Apart from teaching I enjoy doing motivational videos, playing chess.
