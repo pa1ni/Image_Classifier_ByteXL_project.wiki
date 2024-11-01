@@ -44,3 +44,10 @@ Summarizes the key contributions of the project, including the problem solved, t
 Highlights the significant achievements and milestones, such as state-of-the-art performance or innovative techniques.
 ## Future Outlook: 
 Discusses the potential for future research and development, including exploring new architectures, improving model efficiency, and addressing emerging challenges.
+#References
+* https://www.image-net.org/
+* https://www.cs.toronto.edu/~kriz/cifar.html
+* http://yann.lecun.com/exdb/mnist/
+* https://www.tensorflow.org/
+* https://pytorch.org/
+* https://paperswithcode.com/
